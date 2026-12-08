@@ -46,6 +46,6 @@ dlver () {
     dl "$lchecksums" "$ver" windows arm64 zip
 }
 
-for v in "${@:-3.278.0}"; do
+for v in "${@:-3.279.0}"; do
     dlver "$v"
 done
