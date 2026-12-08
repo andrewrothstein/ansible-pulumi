@@ -1,6 +1,6 @@
 ---
 # defaults file for pulumi
-pulumi_ver: v3.278.0
+pulumi_ver: v3.279.0
 pulumi_mirror: https://get.pulumi.com/releases/sdk
 
 pulumi_arch_map:
@@ -3739,3 +3739,17 @@ pulumi_checksums:
     windows-x64: sha512:fe886f2c71f965b9e52c959afec4ec6ba9223534e73ff47bf8c1d9cc124e0f6ac8ac393d0389e0392c0601b0515b4f9e9230b478abce21117965487d0df6b379
     # https://get.pulumi.com/releases/sdk/pulumi-v3.278.0-windows-arm64.zip
     windows-arm64: sha512:658e0c6eb393560b1bad6a411fc6b0c4a42f57fe97b89457dcc508a4a2d2027ac3a006b6b8b283149dd4110f51b747a2b8ac453272e64aa0361f5fa984ec3369
+  # https://github.com/pulumi/pulumi/releases/download/v3.279.0/SHA512SUMS
+  v3.279.0:
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.279.0-linux-arm64.tar.gz
+    linux-arm64: sha512:dcbfb9d232890cea42d9173c632787c7edac55c009ac25d49e304b9058547fd55fabde9382341481a7d7e2f75a914e94532f360d512795090391db6b28d4423b
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.279.0-linux-x64.tar.gz
+    linux-x64: sha512:3134d3bd7098e3f5aa7301354bf356ebd39d6d5d4cf25315135e3d450000e4d1e277ffe9782d2c8052f058af6767d0a9ddceb3ba252c0954c735673500b0ad10
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.279.0-darwin-arm64.tar.gz
+    darwin-arm64: sha512:07f5258954e94a8724e1d4ad93d92b9afccb121bf610757e1fd44c0c13781a0090b8c174c8db1150b3fb795d119afded6ba9e38964cae8b32c672d7f55852841
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.279.0-darwin-x64.tar.gz
+    darwin-x64: sha512:d110b87ebef4a495562335b7c1f87056b933e3788a4ae1e685d3b3fe88b1f3ad1a11998e3f23c647aac6fd55c0d9152749850daef1a675c2d415f9e97d704999
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.279.0-windows-x64.zip
+    windows-x64: sha512:2643a277743667ef928fd9712c00954961e80fef483486fa63bd010371c54fdfa61cc03d9d85cd82e111dcfed95f932711c566b0d7875f043fb7c4863b03cf35
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.279.0-windows-arm64.zip
+    windows-arm64: sha512:1711d0bc94c93a09f9254214b64920460bb20f4dbfc6390e3fe12563df3a408703fc374f8cdf324208d22b96ed86334f715ab97d624c89d96c119a10dce48ef4
