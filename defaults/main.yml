@@ -1,6 +1,6 @@
 ---
 # defaults file for pulumi
-pulumi_ver: v3.279.0
+pulumi_ver: v3.280.0
 pulumi_mirror: https://get.pulumi.com/releases/sdk
 
 pulumi_arch_map:
@@ -3753,3 +3753,17 @@ pulumi_checksums:
     windows-x64: sha512:2643a277743667ef928fd9712c00954961e80fef483486fa63bd010371c54fdfa61cc03d9d85cd82e111dcfed95f932711c566b0d7875f043fb7c4863b03cf35
     # https://get.pulumi.com/releases/sdk/pulumi-v3.279.0-windows-arm64.zip
     windows-arm64: sha512:1711d0bc94c93a09f9254214b64920460bb20f4dbfc6390e3fe12563df3a408703fc374f8cdf324208d22b96ed86334f715ab97d624c89d96c119a10dce48ef4
+  # https://github.com/pulumi/pulumi/releases/download/v3.280.0/SHA512SUMS
+  v3.280.0:
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-linux-arm64.tar.gz
+    linux-arm64: sha512:2ddd04a6d1b6c4fead2711b5200fcc094697dae278a0e3254e5ba460ed8c008ef565633de4934549cb51b66812034ef3091d696424c8a568477aa601bc51c27d
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-linux-x64.tar.gz
+    linux-x64: sha512:c801c8695044bb3c28fbb568419d412ee532342a772e3c18b4450d7fccc5ac76e45794fd9c2ca14433cff490035793d7552442d4b3449f23f84e48712a71844b
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-darwin-arm64.tar.gz
+    darwin-arm64: sha512:349949243da8b23cce615558297cf3495517b3267f67e7f7d7ae4629f76b960be2ae2a6758c2eefbaff4652c6a609c3a275de54edd352826609b07a571e15b22
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-darwin-x64.tar.gz
+    darwin-x64: sha512:0d609b4429288f2cfb4f083a73bb40eb7c5663ea3a5c2b07d9deae2f4e18a93d83797de1bd718b3c3348152d25fc96181ce996eb87414391505cf8a857454912
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-windows-x64.zip
+    windows-x64: sha512:a1abddc3479beed4824345d97fd1bc1c2407c9bcd754d5d586b15d949556542d905b33d67d6743ad1e3b9ba4fdad8a81c45f2f079e547734b3a2bf14674bbba7
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-windows-arm64.zip
+    windows-arm64: sha512:fb6861985aada91ac2d4653319599164821b892965f9da602f542529543853195562241828e8c1f9429ebb5d77ea25e111665f19782c3a2922f0ad368b930ea0
