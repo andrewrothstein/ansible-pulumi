@@ -1,6 +1,6 @@
 ---
 # defaults file for pulumi
-pulumi_ver: v3.280.0
+pulumi_ver: v3.281.0
 pulumi_mirror: https://get.pulumi.com/releases/sdk
 
 pulumi_arch_map:
@@ -3767,3 +3767,17 @@ pulumi_checksums:
     windows-x64: sha512:a1abddc3479beed4824345d97fd1bc1c2407c9bcd754d5d586b15d949556542d905b33d67d6743ad1e3b9ba4fdad8a81c45f2f079e547734b3a2bf14674bbba7
     # https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-windows-arm64.zip
     windows-arm64: sha512:fb6861985aada91ac2d4653319599164821b892965f9da602f542529543853195562241828e8c1f9429ebb5d77ea25e111665f19782c3a2922f0ad368b930ea0
+  # https://github.com/pulumi/pulumi/releases/download/v3.281.0/SHA512SUMS
+  v3.281.0:
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.281.0-linux-arm64.tar.gz
+    linux-arm64: sha512:2bcd2e919ed340c6a6ee03e11d316722dc1ea2552a320a9a9a39f9776a51381329e07382a9ea0d073a7812245b5ee1a1ab51d99133c029f0ae92c653b27fa6c0
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.281.0-linux-x64.tar.gz
+    linux-x64: sha512:98141ddd94bf5e88760c60e254760ef8dcdd602b920dbbf074991bc403c0a90ee6827878463e72573f4ca0c46f1bc4d9d8e9fc59dc17f97f97d55d0ec7562424
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.281.0-darwin-arm64.tar.gz
+    darwin-arm64: sha512:12a51ce3f88981eed1819ad9c880f4f2f4759e09dac4482c4d3eb32a3a06adb3e8e37fe7b570fcb2bf89a6303c27177c6f4d7a99ee46f4120e689b6f18148e8c
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.281.0-darwin-x64.tar.gz
+    darwin-x64: sha512:b2be0b45be19d7478276cc8d6e18e71b98b50263433983d93601423de8dd88f747af191bc454a4280b4d58386d9ed7b003b9e42a7db9c445964164c3eec5dbec
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.281.0-windows-x64.zip
+    windows-x64: sha512:3eef996767709372bdc51012f6b2684c0a3df80cb782b77953115a527ecfd90d0d024bbaa92c24ab7f0119465d83113ac2fe898eed06495d19d81f625f75ad11
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.281.0-windows-arm64.zip
+    windows-arm64: sha512:021a81eeb33ecfd3fc3d717f3bf64c88e855bc17a5ca022cfd04581c497a761747f2c311126cc046053656a85ae07a7db36188b41e0de88fd5a6d5586eda3200
