@@ -1,6 +1,6 @@
 ---
 # defaults file for pulumi
-pulumi_ver: v3.281.0
+pulumi_ver: v3.283.0
 pulumi_mirror: https://get.pulumi.com/releases/sdk
 
 pulumi_arch_map:
@@ -3781,3 +3781,31 @@ pulumi_checksums:
     windows-x64: sha512:3eef996767709372bdc51012f6b2684c0a3df80cb782b77953115a527ecfd90d0d024bbaa92c24ab7f0119465d83113ac2fe898eed06495d19d81f625f75ad11
     # https://get.pulumi.com/releases/sdk/pulumi-v3.281.0-windows-arm64.zip
     windows-arm64: sha512:021a81eeb33ecfd3fc3d717f3bf64c88e855bc17a5ca022cfd04581c497a761747f2c311126cc046053656a85ae07a7db36188b41e0de88fd5a6d5586eda3200
+  # https://github.com/pulumi/pulumi/releases/download/v3.282.0/SHA512SUMS
+  v3.282.0:
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.282.0-linux-arm64.tar.gz
+    linux-arm64: sha512:e651fd59c1cd7cd5e5b7fbc96948e6ae1be5ebf71642c9de0dc27648d0b72675ab1c10eee9c7a7e860b762f7f6c64b9e6d81838c848073178a568bf5339266bf
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.282.0-linux-x64.tar.gz
+    linux-x64: sha512:9d77c80d26f9bb4dadecc5ba21d048147601974e3ad3102b061f2e1920cd5b85470db87929415cf60c3115eb63d9a014b2bfd3da3efbab7787df778813926d41
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.282.0-darwin-arm64.tar.gz
+    darwin-arm64: sha512:8569c02fbd5a81eda2545cdcc087cd590df53dab288ca6355ec36d3ee9a421c5c6223b0fb2aa36ce4c6850582eb505816a89d6779e0521dc95348d3e38ffb7df
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.282.0-darwin-x64.tar.gz
+    darwin-x64: sha512:0fbac718f518ad07129827bd40a4d56829466b7372bf1fb4feadb555dfd3da3440a979b6b57f8b85e5101ba77ad013462e31b94e2ff23acac9103316a81bcdee
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.282.0-windows-x64.zip
+    windows-x64: sha512:bf3d37a4afcc3f88ece050733d282c4a35b89ef7a7eed342b57d041d70ecbdb03227919ba41be4ddc6d36b8e11607a2ab95ae89c2d4c60f6225f3ca569103f66
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.282.0-windows-arm64.zip
+    windows-arm64: sha512:59177f2489ee3043e494832dfc9711a25cfd29fc91ee860c67ff4691d796184388e58375347be8e189e52d182c7d5cd3fac03fe00bf877ce7c87906f9a027aa7
+  # https://github.com/pulumi/pulumi/releases/download/v3.283.0/SHA512SUMS
+  v3.283.0:
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.283.0-linux-arm64.tar.gz
+    linux-arm64: sha512:3e4162db242ec53d3b54c49f4b8b7bbac0b6158ccb1826cfd60079b266de12aaef6087983370cf6a14aaf9564fcbc291db43c8e8fb02c3233df3114eea06ce12
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.283.0-linux-x64.tar.gz
+    linux-x64: sha512:76253a3055190ca4108dac2e9b32e846398c9ececce2df3915029c67b56d193ebde513d2ee97aee8d6ab57fbb1bab25a82cbcf2abc14213c511c65a35a0266fc
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.283.0-darwin-arm64.tar.gz
+    darwin-arm64: sha512:e882764e1cb038a92d7555c363a7c7add5933309876047daf911b22e2e05ff3a128062bd08bc819d3ff83d42ad408624483329516a336c08ce4d38cda8d5943b
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.283.0-darwin-x64.tar.gz
+    darwin-x64: sha512:053105bc87e22b1ad7090d5215f0f6e7e3ce540217c013526df4f8d05ec1f137794fc425762f904b6628aee14733d6c2cb44405ce7dc955e750d6b6041559d64
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.283.0-windows-x64.zip
+    windows-x64: sha512:948be08974811223c1a171f92204606be68fb1d803da49c0fa732e1a6b09b9c52e144d3fc5a57ec0d63618c0ae6b14e10cbc5e41ea24d83c67a418e88b255b17
+    # https://get.pulumi.com/releases/sdk/pulumi-v3.283.0-windows-arm64.zip
+    windows-arm64: sha512:fda07d6f5b270240c25b64ca7b4e30decdebf718b6d65cedc55e18f4aa5d923cf3d5809874d8d50a99eee4a4fd2a0954c882cd4b01080434da534c4fe3d2e4f4
